@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="jv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Belajar Bahasa Jawa - Interaktif & Seru untuk Anak SD</title>
+  <meta name="description" content="Website belajar Bahasa Jawa interaktif untuk anak SD dengan kosakata, cerita bergambar, audio, dan kuis." />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fafafa;
+      color: #2a2a2a;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    a {
+      color: #ef6c00;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    a:hover, a:focus {
+      color: #d84315;
+      outline: none;
+    }
+    header[role="banner"] {
+      background-color: #ef6c00;
+      color: white;
+      padding: 1.8rem 1.5rem;
+      font-size: 1.9rem;
+      font-weight: 900;
+      text-align: center;
+      letter-spacing: 2px;
+      user-select: none;
+      box-shadow: 0 4px 8px rgba(239,108,0,0.3);
+    }
+    nav[role="navigation"] {
+      background-color: #fff3e0;
+      display: flex;
+      justify-content: center;
+      gap: 2.4rem;
+      padding: 1rem 0;
+      font-weight: 600;
+      font-size: 1.05rem;
+      box-shadow: 0 2px 6px rgba(239,108,0,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      padding: 0.5rem 0;
+      border-bottom: 3px solid transparent;
+      transition: border-color 0.3s ease;
+    }
+    nav a:hover, nav a:focus {
+      border-bottom-color: #ef6c00;
+    }
+ header {
+      background: #ef6c00;
+      color: white;
+      padding: 1rem 1rem;
+      text-align: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+ 
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: white;
+      border-radius: 16px;
+      padding: 2rem;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+      animation: slideUp 1s ease-out;
+    }
+    .item {
+      margin-bottom: 1.8rem;
+      padding: 1rem;
+      border-left: 6px solid #ef6c00;
+      background: #fff7f0;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+    }
+    .item:hover {
+      transform: scale(1.02);
+      background: #fff0e0;
+    }
+    audio {
+      display: block;
+      margin-top: 0.5rem;
+      width: 100%;
+    }
+    .nomor {
+      font-weight: bold;
+      font-size: 1.2rem;
+      color: #ef6c00;
+    }
+    .indo, .jawa {
+      font-size: 1rem;
+      margin-top: 0.3rem;
+    }
+    .jawa {
+      color: #4e342e;
+      font-style: italic;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+/* Footer */
+    footer[role="contentinfo"] {
+      background: #4e342e;
+      color: #f9f9f9;
+      text-align: center;
+      padding: 1.5rem 1.5rem;
+      font-size: 0.9rem;
+      user-select: none;
+      letter-spacing: 0.03em;
+      font-weight: 600;
+    }
+    footer a {
+      color: #ffb74d;
+      margin: 0 0.5rem;
+      font-weight: 700;
+      transition: color 0.3s ease;
+    }
+    footer a:hover,
+    footer a:focus {
+      color: #ff6f00;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <header role="banner">
+  <div class="container" style="display: flex; justify-content: center; align-items: center;">
+    <img src="img/logo.svg" alt="Judul Website" style="max-height: 80px;" />
+  </div>
+  </header>
+  <nav aria-label="Navigasi utama" role="navigation">
+    <a href="index.html">Home</a>
+    <a href="kosakata.html">Kosakata</a>
+    <a href="cerita.html">Cerita Bergambar</a>
+    <a href="audio.html">Audio</a>
+    <a href="quiz.html">Kuis</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="index.html#kontak">Kontak</a>
+  </nav>
+<header>🎧 Latihan Mendengarkan Audio Bahasa Jawa</header>
+  <div class="container" style="padding-top: 2rem; padding-bottom: 3rem;">
+  <div class="container">
+    <div class="item">
+      <div class="nomor">1. Selamat pagi</div>
+      <div class="jawa">Sugeng enjing.</div>
+      <audio controls>
+        <source src="audio3/potongan_1.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">2. Selamat siang</div>
+      <div class="jawa">Sugeng siang.</div>
+      <audio controls>
+        <source src="audio3/potongan_2.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">3. Selamat malam</div>
+      <div class="jawa">Sugeng dalu.</div>
+      <audio controls>
+        <source src="audio3/potongan_3.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">4. Apa kabar?</div>
+      <div class="jawa">Piye kabarmu?.</div>
+      <audio controls>
+        <source src="audio3/potongan_4.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">5. Saya sehat</div>
+      <div class="jawa">Aku waras.</div>
+      <audio controls>
+        <source src="audio3/potongan_5.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">6. Terima kasih</div>
+      <div class="jawa">Matur nuwun.</div>
+      <audio controls>
+        <source src="audio3/potongan_6.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">7. Sama-sama</div>
+      <div class="jawa">Sami-sami.</div>
+      <audio controls>
+        <source src="audio3/potongan_7.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">8. Maaf</div>
+      <div class="jawa">Nyuwun pangapunten.</div>
+      <audio controls>
+        <source src="audio3/potongan_8.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">9. Permisi</div>
+      <div class="jawa">Nuwun sewu.</div>
+      <audio controls>
+        <source src="audio3/potongan_9.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">10. Tolong</div>
+      <div class="jawa">Tulung.</div>
+      <audio controls>
+        <source src="audio3/potongan_10.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">11. Saya</div>
+      <div class="jawa">Kula / Aku.</div>
+      <audio controls>
+        <source src="audio3/potongan_11.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">12. Kamu</div>
+      <div class="jawa">Panjenengan / Kowé.</div>
+      <audio controls>
+        <source src="audio3/potongan_12.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">13. Dia</div>
+      <div class="jawa">Dheweke.</div>
+      <audio controls>
+        <source src="audio3/potongan_13.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">14. Kami</div>
+      <div class="jawa">Kita.</div>
+      <audio controls>
+        <source src="audio3/potongan_14.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">15. Mereka</div>
+      <div class="jawa">Wong-wong.</div>
+      <audio controls>
+        <source src="audio3/potongan_15.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">16. Ya</div>
+      <div class="jawa">Inggih / Iyo.</div>
+      <audio controls>
+        <source src="audio3/potongan_16.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">17. Tidak</div>
+      <div class="jawa">Ora.</div>
+      <audio controls>
+        <source src="audio3/potongan_17.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">18. Makan</div>
+      <div class="jawa">Mangan.</div>
+      <audio controls>
+        <source src="audio3/potongan_18.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">19. Minum</div>
+      <div class="jawa">Ngombe.</div>
+      <audio controls>
+        <source src="audio3/potongan_19.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">20. Tidur</div>
+      <div class="jawa">Turu.</div>
+      <audio controls>
+        <source src="audio3/potongan_20.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">21. Belajar</div>
+      <div class="jawa">Sinau.</div>
+      <audio controls>
+        <source src="audio3/potongan_21.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">22. Pergi</div>
+      <div class="jawa">Lunga.</div>
+      <audio controls>
+        <source src="audio3/potongan_22.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">23. Datang</div>
+      <div class="jawa">Teka.</div>
+      <audio controls>
+        <source src="audio3/potongan_23.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">24. Rumah</div>
+      <div class="jawa">Omah.</div>
+      <audio controls>
+        <source src="audio3/potongan_24.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">25. Sekolah</div>
+      <div class="jawa">Sekolah.</div>
+      <audio controls>
+        <source src="audio3/potongan_25.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">26. Guru</div>
+      <div class="jawa">Guru.</div>
+      <audio controls>
+        <source src="audio3/potongan_26.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">27. Teman</div>
+      <div class="jawa">Kanca.</div>
+      <audio controls>
+        <source src="audio3/potongan_27.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">28. Nama saya...</div>
+      <div class="jawa">Jenengku....</div>
+      <audio controls>
+        <source src="audio3/potongan_28.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">29. Senang bertemu</div>
+      <div class="jawa">Suka ketemu.</div>
+      <audio controls>
+        <source src="audio3/potongan_29.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">30. Hati-hati</div>
+      <div class="jawa">Aja sembrono.</div>
+      <audio controls>
+        <source src="audio3/potongan_30.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">31. Ayo!</div>
+      <div class="jawa">Ayo!.</div>
+      <audio controls>
+        <source src="audio3/potongan_31.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">32. Cepat</div>
+      <div class="jawa">Cepet.</div>
+      <audio controls>
+        <source src="audio3/potongan_32.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">33. Lambat</div>
+      <div class="jawa">Alon.</div>
+      <audio controls>
+        <source src="audio3/potongan_33.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">34. Besok</div>
+      <div class="jawa">Sesuk.</div>
+      <audio controls>
+        <source src="audio3/potongan_34.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">35. Kemarin</div>
+      <div class="jawa">Wingi.</div>
+      <audio controls>
+        <source src="audio3/potongan_35.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">36. Sekarang</div>
+      <div class="jawa">Saiki.</div>
+      <audio controls>
+        <source src="audio3/potongan_36.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">37. Pagi ini</div>
+      <div class="jawa">Enjing iki.</div>
+      <audio controls>
+        <source src="audio3/potongan_37.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">38. Siang ini</div>
+      <div class="jawa">Siang iki.</div>
+      <audio controls>
+        <source src="audio3/potongan_38.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">39. Malam ini</div>
+      <div class="jawa">Bengi iki.</div>
+      <audio controls>
+        <source src="audio3/potongan_39.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">40. Apa ini?</div>
+      <div class="jawa">Iki apa?.</div>
+      <audio controls>
+        <source src="audio3/potongan_40.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">41. Berapa harganya?</div>
+      <div class="jawa">Pinten regane?.</div>
+      <audio controls>
+        <source src="audio3/potongan_41.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">42. Saya tidak tahu</div>
+      <div class="jawa">Aku ora ngerti.</div>
+      <audio controls>
+        <source src="audio3/potongan_42.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">43. Boleh saya bertanya?</div>
+      <div class="jawa">Boleh kula takon?.</div>
+      <audio controls>
+        <source src="audio3/potongan_43.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">44. Saya suka</div>
+      <div class="jawa">Aku seneng.</div>
+      <audio controls>
+        <source src="audio3/potongan_44.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">45. Saya tidak suka</div>
+      <div class="jawa">Aku ora seneng.</div>
+      <audio controls>
+        <source src="audio3/potongan_45.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">46. Ini enak</div>
+      <div class="jawa">Iki enak.</div>
+      <audio controls>
+        <source src="audio3/potongan_46.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">47. Itu bagus</div>
+      <div class="jawa">Kuwi apik.</div>
+      <audio controls>
+        <source src="audio3/potongan_47.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">48. Selamat jalan</div>
+      <div class="jawa">Sugeng tindak.</div>
+      <audio controls>
+        <source src="audio3/potongan_48.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">49. Selamat tinggal</div>
+      <div class="jawa">Sugeng tetep.</div>
+      <audio controls>
+        <source src="audio3/potongan_49.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">50. Sampai jumpa</div>
+      <div class="jawa">Nganti ketemu maneh.</div>
+      <audio controls>
+        <source src="audio3/potongan_50.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">51. Makan pagi</div>
+      <div class="jawa">Sarapan.</div>
+      <audio controls>
+        <source src="audio3/potongan_51.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">52. Makan siang</div>
+      <div class="jawa">Dhahar awan.</div>
+      <audio controls>
+        <source src="audio3/potongan_52.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">53. Makan malam</div>
+      <div class="jawa">Dhahar bengi.</div>
+      <audio controls>
+        <source src="audio3/potongan_53.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">54. Saya lapar</div>
+      <div class="jawa">Aku luwe.</div>
+      <audio controls>
+        <source src="audio3/potongan_54.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">55. Saya haus</div>
+      <div class="jawa">Aku ngelak.</div>
+      <audio controls>
+        <source src="audio3/potongan_55.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">56. Cuaca panas</div>
+      <div class="jawa">Cuaca panas.</div>
+      <audio controls>
+        <source src="audio3/potongan_56.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">57. Cuaca dingin</div>
+      <div class="jawa">Cuaca adhem.</div>
+      <audio controls>
+        <source src="audio3/potongan_57.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">58. Hujan turun</div>
+      <div class="jawa">Udan mudhun.</div>
+      <audio controls>
+        <source src="audio3/potongan_58.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">59. Matahari bersinar</div>
+      <div class="jawa">Srengenge madhangi.</div>
+      <audio controls>
+        <source src="audio3/potongan_59.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">60. Langit cerah</div>
+      <div class="jawa">Langite cerah.</div>
+      <audio controls>
+        <source src="audio3/potongan_60.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">61. Saya senang</div>
+      <div class="jawa">Aku bungah.</div>
+      <audio controls>
+        <source src="audio3/potongan_61.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">62. Saya sedih</div>
+      <div class="jawa">Aku sedhih.</div>
+      <audio controls>
+        <source src="audio3/potongan_62.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">63. Saya marah</div>
+      <div class="jawa">Aku nesu.</div>
+      <audio controls>
+        <source src="audio3/potongan_63.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">64. Saya takut</div>
+      <div class="jawa">Aku wedi.</div>
+      <audio controls>
+        <source src="audio3/potongan_64.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">65. Saya bingung</div>
+      <div class="jawa">Aku bingung.</div>
+      <audio controls>
+        <source src="audio3/potongan_65.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">66. Saya pusing</div>
+      <div class="jawa">Aku mumet.</div>
+      <audio controls>
+        <source src="audio3/potongan_66.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">67. Saya capek</div>
+      <div class="jawa">Aku kesel.</div>
+      <audio controls>
+        <source src="audio3/potongan_67.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">68. Saya mau tidur</div>
+      <div class="jawa">Aku arep turu.</div>
+      <audio controls>
+        <source src="audio3/potongan_68.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">69. Saya sudah makan</div>
+      <div class="jawa">Aku wis mangan.</div>
+      <audio controls>
+        <source src="audio3/potongan_69.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">70. Saya belum makan</div>
+      <div class="jawa">Aku durung mangan.</div>
+      <audio controls>
+        <source src="audio3/potongan_70.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">71. Tolong bantu saya</div>
+      <div class="jawa">Tulung tulungi aku.</div>
+      <audio controls>
+        <source src="audio3/potongan_71.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">72. Di mana toilet?</div>
+      <div class="jawa">Toilet ana endi?.</div>
+      <audio controls>
+        <source src="audio3/potongan_72.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">73. Saya ingin minum</div>
+      <div class="jawa">Aku pengin ngombe.</div>
+      <audio controls>
+        <source src="audio3/potongan_73.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">74. Apa kamu mengerti?</div>
+      <div class="jawa">Kowé ngerti?.</div>
+      <audio controls>
+        <source src="audio3/potongan_74.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">75. Saya tidak mengerti</div>
+      <div class="jawa">Aku ora ngerti.</div>
+      <audio controls>
+        <source src="audio3/potongan_75.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">76. Ulangi sekali lagi</div>
+      <div class="jawa">Baleni sepisan maneh.</div>
+      <audio controls>
+        <source src="audio3/potongan_76.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">77. Pelan-pelan</div>
+      <div class="jawa">Alon-alon.</div>
+      <audio controls>
+        <source src="audio3/potongan_77.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">78. Cepatlah</div>
+      <div class="jawa">Cepetana.</div>
+      <audio controls>
+        <source src="audio3/potongan_78.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">79. Ayo kita mulai</div>
+      <div class="jawa">Ayo miwiti.</div>
+      <audio controls>
+        <source src="audio3/potongan_79.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">80. Berhenti dulu</div>
+      <div class="jawa">Mampir dhisik.</div>
+      <audio controls>
+        <source src="audio3/potongan_80.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">81. Selamat datang</div>
+      <div class="jawa">Sugeng rawuh.</div>
+      <audio controls>
+        <source src="audio3/potongan_81.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">82. Selamat belajar</div>
+      <div class="jawa">Sugeng sinau.</div>
+      <audio controls>
+        <source src="audio3/potongan_82.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">83. Jangan lupa</div>
+      <div class="jawa">Aja lali.</div>
+      <audio controls>
+        <source src="audio3/potongan_83.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">84. Saya setuju</div>
+      <div class="jawa">Aku setuju.</div>
+      <audio controls>
+        <source src="audio3/potongan_84.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">85. Saya tidak setuju</div>
+      <div class="jawa">Aku ora setuju.</div>
+      <audio controls>
+        <source src="audio3/potongan_85.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">86. Itu benar</div>
+      <div class="jawa">Kuwi bener.</div>
+      <audio controls>
+        <source src="audio3/potongan_86.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">87. Itu salah</div>
+      <div class="jawa">Kuwi salah.</div>
+      <audio controls>
+        <source src="audio3/potongan_87.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">88. Silakan duduk</div>
+      <div class="jawa">Mangga lenggah.</div>
+      <audio controls>
+        <source src="audio3/potongan_88.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">89. Silakan masuk</div>
+      <div class="jawa">Mangga mlebu.</div>
+      <audio controls>
+        <source src="audio3/potongan_89.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">90. Silakan makan</div>
+      <div class="jawa">Mangga dhahar.</div>
+      <audio controls>
+        <source src="audio3/potongan_90.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">91. Saya senang membantu</div>
+      <div class="jawa">Aku seneng nulungi.</div>
+      <audio controls>
+        <source src="audio3/potongan_91.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">92. Jangan khawatir</div>
+      <div class="jawa">Aja kuwatir.</div>
+      <audio controls>
+        <source src="audio3/potongan_92.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">93. Tenang saja</div>
+      <div class="jawa">Anteng wae.</div>
+      <audio controls>
+        <source src="audio3/potongan_93.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">94. Semangat!</div>
+      <div class="jawa">Semangat!.</div>
+      <audio controls>
+        <source src="audio3/potongan_94.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">95. Bisa lebih keras?</div>
+      <div class="jawa">Bisa luwih banter?.</div>
+      <audio controls>
+        <source src="audio3/potongan_95.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">96. Bisa lebih pelan?</div>
+      <div class="jawa">Bisa luwih alon?.</div>
+      <audio controls>
+        <source src="audio3/potongan_96.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">97. Saya bangga padamu</div>
+      <div class="jawa">Aku bangga marang kowe.</div>
+      <audio controls>
+        <source src="audio3/potongan_97.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">98. Kamu hebat</div>
+      <div class="jawa">Kowé apik banget.</div>
+      <audio controls>
+        <source src="audio3/potongan_98.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>
+    
+    <div class="item">
+      <div class="nomor">99. Terus berlatih</div>
+      <div class="jawa">Terus sinau.</div>
+      <audio controls>
+        <source src="audio3/potongan_99.mp3" type="audio/mpeg" />
+        Browser tidak mendukung audio.
+      </audio>
+    </div>   
+  </div>
+
+
+<footer role="contentinfo">
+    &copy; 2025 Belajar Bahasa Jawa. All rights reserved.
+    <br />
+    <a href="#kosakata">Kosakata</a> | <a href="#cerita">Cerita</a> | <a href="#kuis">Kuis</a> | <a href="#kontak">Kontak</a>
+  </footer>
+</body>
+</html>

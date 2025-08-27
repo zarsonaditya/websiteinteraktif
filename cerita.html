@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="jv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Belajar Bahasa Jawa - Interaktif & Seru untuk Anak SD</title>
+  <meta name="description" content="Website belajar Bahasa Jawa interaktif untuk anak SD dengan kosakata, cerita bergambar, audio, dan kuis." />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fafafa;
+      color: #2a2a2a;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    a {
+      color: #ef6c00;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    a:hover, a:focus {
+      color: #d84315;
+      outline: none;
+    }
+    header[role="banner"] {
+      background-color: #ef6c00;
+      color: white;
+      padding: 1.8rem 1.5rem;
+      font-size: 1.9rem;
+      font-weight: 900;
+      text-align: center;
+      letter-spacing: 2px;
+      user-select: none;
+      box-shadow: 0 4px 8px rgba(239,108,0,0.3);
+    }
+    nav[role="navigation"] {
+      background-color: #fff3e0;
+      display: flex;
+      justify-content: center;
+      gap: 2.4rem;
+      padding: 1rem 0;
+      font-weight: 600;
+      font-size: 1.05rem;
+      box-shadow: 0 2px 6px rgba(239,108,0,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      padding: 0.5rem 0;
+      border-bottom: 3px solid transparent;
+      transition: border-color 0.3s ease;
+    }
+    nav a:hover, nav a:focus {
+      border-bottom-color: #ef6c00;
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+.story-card {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 0.6s ease both;
+}
+.story-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+.story-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+@media (min-width: 600px) {
+  .story-content {
+    flex-direction: row;
+    align-items: center;
+  }
+  .story-content img {
+    width: 20%;
+  }
+  .story-content p {
+    width: 50%;
+    padding-left: 1rem;
+  }
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Footer */
+    footer[role="contentinfo"] {
+      background: #4e342e;
+      color: #f9f9f9;
+      text-align: center;
+      padding: 1.5rem 1.5rem;
+      font-size: 0.9rem;
+      user-select: none;
+      letter-spacing: 0.03em;
+      font-weight: 600;
+    }
+    footer a {
+      color: #ffb74d;
+      margin: 0 0.5rem;
+      font-weight: 700;
+      transition: color 0.3s ease;
+    }
+    footer a:hover,
+    footer a:focus {
+      color: #ff6f00;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+ <header role="banner">
+  <div class="container" style="display: flex; justify-content: center; align-items: center;">
+    <img src="img/logo.svg" alt="Judul Website" style="max-height: 80px;" />
+  </div>
+  </header>
+  <nav aria-label="Navigasi utama" role="navigation">
+    <a href="index.html">Home</a>
+    <a href="pilihan.html">Kosakata</a>
+    <a href="cerita.html">Cerita Bergambar</a>
+    <a href="audio.html">Audio</a>
+    <a href="quiz.html">Kuis</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="index.html#kontak">Kontak</a>
+  </nav>
+  <div class="story-card">
+  <h1>Lutung Kasarung</h1>
+  <div class="story-content">
+    <img src="img/lutung-kasarung.jpg" alt="Lutung Kasarung">
+    <p>
+      Nalika semana, ana sawijining putri ayu jenenge Purbasari. Dheweke diusir saka keraton amarga fitnah saka kakange dhewe, Purbararang. Purbasari banjur urip dhewekan ing alas.
+      <br><br>
+      Ing kono, dheweke ketemu karo sawijining lutung, kethèk ireng sing bisa ngomong lan tumindak kaya manungsa. Lutung iki sejatiné pangeran sing kena kutukan amarga salah sawijining kesalahan nalika dadi raja.
+      <br><br>
+      Lutung Kasarung nulungi Purbasari saben dina — nyedhiyakake panganan, nglindhungi saka kéwan buas, lan nggawé omah cilik sing ayem. Suwe-suwe, Purbasari dadi seneng karo Lutung kuwi, senadyan wujudé mung kaya kéwan.
+      <br><br>
+      Wektu kraton ngundang Purbasari bali, Purbararang nyoba ngisin-isini adikné lan nantang sapa sing duwé calon suami paling bagus. Nanging nalika Lutung Kasarung metu lan nglilani kutukané, dheweke malih dadi pangeran gagah.
+      <br><br>
+      Kabeh wong kaget, lan Purbasari menang tantangan. Dheweke bali dadi putri ratu lan Lutung Kasarung — saiki wis dadi manungsa — dadi kancané urip nganti tuwa.
+    </p>
+
+<p>
+      Dahulu kala, hiduplah seorang putri cantik bernama Purbasari. Ia diusir dari istana karena fitnah dari kakaknya sendiri, Purbararang. Purbasari pun hidup sendirian di hutan.
+      <br><br>
+      Di hutan itu, ia bertemu dengan seekor lutung, kera hitam yang bisa bicara dan berperilaku seperti manusia. Lutung itu sebenarnya adalah seorang pangeran yang dikutuk karena suatu kesalahan di masa lalunya.
+      <br><br>
+      Lutung Kasarung membantu Purbasari setiap hari — memberinya makanan, melindunginya dari binatang buas, dan membangun rumah kecil yang nyaman. Lama-kelamaan, Purbasari menjadi sayang pada Lutung itu, meskipun wujudnya hanya seekor kera.
+      <br><br>
+      Suatu hari, istana mengundang Purbasari kembali. Purbararang mencoba mempermalukan adiknya dengan menantangnya: siapa yang memiliki calon suami paling tampan. Namun ketika Lutung Kasarung menghilangkan kutukannya, ia berubah menjadi pangeran yang sangat tampan.
+      <br><br>
+      Semua orang kagum, dan Purbasari memenangkan tantangan itu. Ia kembali menjadi putri raja, dan Lutung Kasarung — yang kini menjadi pangeran — menjadi pasangan hidupnya hingga tua.
+    </p>
+
+  </div>
+</div>
+ <div class="story-card">
+  <h1>Timun Emas</h1>
+  <div class="story-content">
+    <img src="img/timun-emas.jpg" alt="Timun Emas">
+    <p>
+      Dene crita iki kedadian ing sawijining desa cilik ing pinggir alas. Wektu kuwi ana wong tuwa wadon jenenge Mbok Sarni sing urip dewekan. Mbok Sarni wis suwé ngimpi duwé anak, nanging urung diwenehi Gusti.
+      <br><br>
+      Saben dina, Mbok Sarni ndedonga lan nyilih banyu suci saka gunung. Ing sawijining sore, nalika dheweke nyambut gawe ing kebon, ana raksasa teka lan nyedhaki.
+      <br><br>
+      “Aku bisa maringi kowe anak,” kandha sang raksasa. “Tapi anak kuwi kudu kok pasrahaké marang aku nalika wis umur 17 taun.” Mbok Sarni, amarga banget kepingine duwé anak, nampa perjanjian kuwi. Raksasa maringi biji timun sak sakclup tangan.
+      <br><br>
+      Sawisé ditandur, saka biji kuwi tuwuh woh timun emas sing sumilak. Nalika woh kuwi dibelah, kaget Mbok Sarni weruh ana bayi ayu nang njero. Bayi kuwi dijenengi Timun Mas.
+      <br><br>
+      Wektu lumaku. Timun Mas dadi bocah ayu lan pinter. Nanging saben taun, rasa wedi Mbok Sarni tuwuh, amarga wektu janji karo raksasa saya cedhak. Nalika Timun Mas umur 16 taun, Mbok Sarni nyedhaki pertapa ing gunung kanggo njaluk pitulung.
+      <br><br>
+      Pertapa maringi telung benda: wiji timun, uyah, lan terasi. “Gunakake iki nalika raksasa nyerang. Siji-sijiné harapanmu ana ing kene,” kandhane.
+      <br><br>
+      Nalika dina sing ditakuti teka, raksasa muncul lan nuntut Timun Mas. Mbok Sarni ngongkon Timun Mas mlayu menyang alas. Raksasa banjur ngejar Timun Mas kanthi nesu.
+      <br><br>
+      Nalika wis meh kejiret, Timun Mas nyebar wiji timun. Dumadakan alas kang sithik dadi alas gedhé lan rimbun. Raksasa kesandung, nanging bisa nerusaké. Timun Mas banjur nyebar uyah — segara asin tuwuh saka bumi, nyegah raksasa manèh.
+      <br><br>
+      Nanging raksasa isih bisa nyebrang. Banjur Timun Mas nyebar terasi. Sakcedhake, lemah dadi rawa lempung lan jeblugan sing njebloské raksasa menyang njero lemah nganti ilang tanpa tilas.
+      <br><br>
+      Timun Mas slamet. Dheweke bali menyang omahé, lan urip bahagia bareng Mbok Sarni. Desa iku banjur dikenal dadi desa sing suci, amarga wis nyekseni kekuatan tulus saka wong tuwa lan keberanian anak wadon kang wani ngadhepi bebaya.
+    </p>
+    <p>
+      Dahulu kala, di sebuah desa kecil dekat hutan, hiduplah seorang wanita tua bernama Mbok Sarni. Ia hidup sendirian dan sudah lama menginginkan seorang anak, namun belum juga dikaruniai keturunan.
+      <br><br>
+      Setiap hari, Mbok Sarni berdoa dan mengambil air suci dari gunung. Suatu sore, saat ia bekerja di kebun, datanglah sesosok raksasa yang tinggi dan menyeramkan.
+      <br><br>
+      “Aku bisa memberimu anak,” kata sang raksasa. “Tapi, saat anak itu berumur 17 tahun, kamu harus menyerahkannya kepadaku.” Karena sangat ingin memiliki anak, Mbok Sarni menyetujui perjanjian tersebut. Sang raksasa lalu memberikan biji mentimun emas.
+      <br><br>
+      Setelah ditanam, tumbuhlah sebuah buah timun berwarna keemasan. Ketika dibelah, Mbok Sarni terkejut karena di dalamnya ada seorang bayi perempuan cantik. Ia pun menamainya Timun Mas.
+      <br><br>
+      Tahun demi tahun berlalu. Timun Mas tumbuh menjadi gadis yang baik, cerdas, dan sangat disayangi warga desa. Namun di balik kebahagiaan itu, Mbok Sarni menyimpan rasa cemas karena janji dengan sang raksasa semakin dekat.
+      <br><br>
+      Ketika Timun Mas berusia 16 tahun, Mbok Sarni pergi ke gunung dan meminta pertolongan kepada seorang pertapa. Pertapa itu memberikan tiga benda: biji mentimun, garam, dan terasi. “Gunakan ini untuk menyelamatkan diri dari raksasa nanti,” pesannya.
+      <br><br>
+      Hari yang ditakuti pun tiba. Sang raksasa datang untuk menagih janji. Mbok Sarni segera menyuruh Timun Mas lari ke hutan. Raksasa mengejarnya dengan amarah membara.
+      <br><br>
+      Saat hampir tertangkap, Timun Mas melempar biji mentimun ke tanah. Tiba-tiba, muncul hutan lebat yang menghalangi langkah sang raksasa. Tapi raksasa itu tetap bisa melewatinya.
+      <br><br>
+      Lalu Timun Mas melemparkan garam. Seketika muncul lautan luas yang dalam. Raksasa sempat kesulitan, tapi tetap berhasil menyeberang. Akhirnya, Timun Mas melempar terasi. Tanah berubah menjadi rawa lumpur panas yang mendidih dan menelan raksasa hingga lenyap.
+      <br><br>
+      Timun Mas pun selamat. Ia pulang ke rumah dan memeluk Mbok Sarni dengan gembira. Mereka hidup bahagia dan damai tanpa ketakutan lagi. Kisah keberanian Timun Mas pun dikenang oleh warga desa sepanjang masa.
+    </p>
+  </div>
+</div>
+
+ <div class="story-card">
+  <h1>Roro Jongrang</h1>
+  <div class="story-content">
+    <img src="img/roro-jongrang.jpg" alt="Roro Jongrang">
+      <p>
+      Dahulu kala, ada dua kerajaan besar di tanah Jawa: Kerajaan Pengging dan Kerajaan Prambanan. Pengging dipimpin oleh Raja Baka, seorang raja yang kuat dan angkuh. Ia memiliki putri yang sangat cantik bernama Roro Jonggrang.
+      <br><br>
+      Suatu hari, Prabu Damar Moyo dari Kerajaan Pengging mengirim putranya, Bandung Bondowoso, untuk menyerang Prambanan. Dalam pertempuran hebat, Raja Baka gugur, dan Prambanan jatuh ke tangan Bandung Bondowoso.
+      <br><br>
+      Saat melihat Roro Jonggrang, Bandung langsung jatuh cinta. Ia melamar sang putri. Namun Roro Jonggrang yang tidak suka pada musuh ayahnya berusaha menolak dengan halus. Ia mengajukan syarat: Bandung harus membangun seribu candi dalam satu malam.
+      <br><br>
+      Dengan bantuan pasukan jin, Bandung Bondowoso mulai membangun candi. Dalam waktu singkat, candi-candi hampir selesai. Roro Jonggrang pun panik dan meminta para dayang untuk menumbuk padi dan menyalakan obor, seolah hari sudah pagi.
+      <br><br>
+      Jin-jin pun ketakutan karena mengira matahari akan terbit. Mereka kabur sebelum candi ke-1000 selesai.
+      <br><br>
+      Bandung Bondowoso murka ketika tahu dirinya telah ditipu. Dengan kecewa dan amarah, ia mengutuk Roro Jonggrang menjadi arca batu untuk melengkapi candi ke-1000.
+      <br><br>
+      Hingga kini, di kompleks Candi Prambanan, berdiri sebuah arca wanita cantik yang dipercaya sebagai Roro Jonggrang — bukti cinta dan kutukan yang abadi.
+    </p>
+    <p>
+      Jaman mbiyen, ana loro kraton gedhé ing tanah Jawa: Kraton Pengging lan Kraton Prambanan. Pengging dipimpin dening Raja Baka, raja sing gagah nanging angkara murka. Dheweke nduwèni putri ayu jenenge Roro Jonggrang.
+      <br><br>
+      Sawijining dina, Prabu Damar Moyo saka Pengging ngutus putrane, Bandung Bondowoso, kanggo nyerang Prambanan. Ing peperangan sengit, Raja Baka tiwas, lan Prambanan direbut Bandung Bondowoso.
+      <br><br>
+      Nalika ketemu Roro Jonggrang, Bandung langsung kagum lan jatuh tresna. Dheweke banjur nglamar sang putri. Nanging Roro Jonggrang ora gelem nampa, amarga sengit marang mungsuhe bapakne. Supaya ora langsung nolak, Roro Jonggrang menehi syarat: Bandung kudu nggawe sewu candi mung sajrone sak bengi.
+      <br><br>
+      Kanthi bantuan jin-jin sakti, Bandung Bondowoso wiwit mbangun candi-candi. Ora suwe, candi wis nganti meh rampung. Roro Jonggrang dadi bingung lan ngajak para dayang supaya numbuk pari lan murubaké obor, seolah-olah subuh wis teka.
+      <br><br>
+      Jin-jin kaget lan mikir dina wis padhang. Padha kabur lan ora nerusaké bangunane. Candi mung nganti angka 999.
+      <br><br>
+      Bandung Bondowoso nesu nalika ngerti yen dheweke diapusi. Amarga nesu lan kecewa, dheweke ngutuk Roro Jonggrang dadi arca watu kanggo nyempurnakake candi kaping 1000.
+      <br><br>
+      Nganti saiki, ing kompleks Candi Prambanan, isih ana arca putri ayu sing dipercaya minangka Roro Jonggrang — sawijining crita katresnan lan kutukan kang langgeng.
+    </p>
+  </div>
+  </div>
+
+<footer role="contentinfo">
+    &copy; 2025 Belajar Bahasa Jawa. All rights reserved.
+    <br />
+    <a href="#kosakata">Kosakata</a> | <a href="#cerita">Cerita</a> | <a href="#kuis">Kuis</a> | <a href="#kontak">Kontak</a>
+  </footer>
+
+</body>
+</html>

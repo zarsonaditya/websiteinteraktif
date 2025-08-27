@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="jv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Belajar Bahasa Jawa - Interaktif & Seru untuk Anak SD</title>
+  <meta name="description" content="Website belajar Bahasa Jawa interaktif untuk anak SD dengan kosakata, cerita bergambar, audio, dan kuis." />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fafafa;
+      color: #2a2a2a;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    a {
+      color: #ef6c00;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    a:hover, a:focus {
+      color: #d84315;
+      outline: none;
+    }
+    header[role="banner"] {
+      background-color: #ef6c00;
+      color: white;
+      padding: 1.8rem 1.5rem;
+      font-size: 1.9rem;
+      font-weight: 900;
+      text-align: center;
+      letter-spacing: 2px;
+      user-select: none;
+      box-shadow: 0 4px 8px rgba(239,108,0,0.3);
+    }
+    nav[role="navigation"] {
+      background-color: #fff3e0;
+      display: flex;
+      justify-content: center;
+      gap: 2.4rem;
+      padding: 1rem 0;
+      font-weight: 600;
+      font-size: 1.05rem;
+      box-shadow: 0 2px 6px rgba(239,108,0,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      padding: 0.5rem 0;
+      border-bottom: 3px solid transparent;
+      transition: border-color 0.3s ease;
+    }
+    nav a:hover, nav a:focus {
+      border-bottom-color: #ef6c00;
+    }
+ .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+.krama-wrapper {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeSlideIn 1s ease forwards;
+    animation-delay: 0.4s;
+  }
+
+  @keyframes fadeSlideIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .krama-box {
+    background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+    border: 2px solid #ef6c00;
+    border-radius: 16px;
+    padding: 5.5rem;
+    margin: 2rem 0;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .krama-box:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+  }
+
+  .krama-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  .krama-icon {
+    font-size: 2.8rem;
+  }
+
+.krama-text {
+  text-align: left;
+}
+
+.krama-text h2 {
+  margin: 0;
+  color: #d84315;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.krama-text p {
+  margin: 0.4rem 0 0;
+  font-size: 1rem;
+  color: #555;
+  text-align: center;
+}
+
+  .krama-arrow {
+    font-size: 2rem;
+    transition: transform 0.3s ease;
+  }
+
+  .krama-box:hover .krama-arrow {
+    transform: translateX(6px);
+  }
+
+  @media (max-width: 600px) {
+    .krama-content {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .krama-arrow {
+      align-self: flex-end;
+    }
+  }
+/* Footer */
+    footer[role="contentinfo"] {
+      background: #4e342e;
+      color: #f9f9f9;
+      text-align: center;
+      padding: 1.5rem 1.5rem;
+      font-size: 0.9rem;
+      user-select: none;
+      letter-spacing: 0.03em;
+      font-weight: 600;
+    }
+    footer a {
+      color: #ffb74d;
+      margin: 0 0.5rem;
+      font-weight: 700;
+      transition: color 0.3s ease;
+    }
+    footer a:hover,
+    footer a:focus {
+      color: #ff6f00;
+      outline: none;
+    }
+</style>
+
+   
+</head>
+<body>
+  <header role="banner">
+    <div class="container">
+     <img src="img/logo.svg" alt="Judul Website" style="max-height: 80px;" />
+    </div>
+  </header>
+  <nav aria-label="Navigasi utama" role="navigation">
+    <a href="index.html">Home</a>
+    <a href="pilihan.html">Kosakata</a>
+    <a href="cerita.html">Cerita Bergambar</a>
+    <a href="audio.html">Audio</a>
+    <a href="quiz.html">Kuis</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="index.html#kontak">Kontak</a>
+  </nav>
+<div class="container">
+  <div class="krama-wrapper animate-in">
+    <div class="krama-box" onclick="window.location.href='kosakata.html'">
+      <div class="krama-content">
+        <span class="krama-icon">📘</span>
+        <div class="krama-text">
+          <h2>Kosakata Bahasa Jawa </h2>
+          <p>Kosakata bahasa jawa sehari-hari</p>
+        </div>
+        <div class="krama-arrow">➡️</div>
+      </div>
+    </div>
+  </div>
+</div>
+  <div class="container">
+  <div class="krama-wrapper animate-in">
+    <div class="krama-box" onclick="window.location.href='krama.html'">
+      <div class="krama-content">
+        <span class="krama-icon">📘</span>
+        <div class="krama-text">
+          <h2>Kosakata Bahasa Krama Jawa</h2>
+          <p>Kosakata dalam Bahasa Jawa Krama yang sopan dan halus!</p>
+        </div>
+        <div class="krama-arrow">➡️</div>
+      </div>
+    </div>
+  </div>
+</div>
+<footer role="contentinfo">
+    &copy; 2025 Belajar Bahasa Jawa. All rights reserved.
+    <br />
+    <a href="#kosakata">Kosakata</a> | <a href="#cerita">Cerita</a> | <a href="#kuis">Kuis</a> | <a href="#kontak">Kontak</a>
+  </footer>
+</body>
+</html>

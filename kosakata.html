@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="jv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Belajar Bahasa Jawa - Interaktif & Seru untuk Anak SD</title>
+  <meta name="description" content="Website belajar Bahasa Jawa interaktif untuk anak SD dengan kosakata, cerita bergambar, audio, dan kuis." />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fafafa;
+      color: #2a2a2a;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    a {
+      color: #ef6c00;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    a:hover, a:focus {
+      color: #d84315;
+      outline: none;
+    }
+    header[role="banner"] {
+      background-color: #ef6c00;
+      color: white;
+      padding: 1.8rem 1.5rem;
+      font-size: 1.9rem;
+      font-weight: 900;
+      text-align: center;
+      letter-spacing: 2px;
+      user-select: none;
+      box-shadow: 0 4px 8px rgba(239,108,0,0.3);
+    }
+    nav[role="navigation"] {
+      background-color: #fff3e0;
+      display: flex;
+      justify-content: center;
+      gap: 2.4rem;
+      padding: 1rem 0;
+      font-weight: 600;
+      font-size: 1.05rem;
+      box-shadow: 0 2px 6px rgba(239,108,0,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      padding: 0.5rem 0;
+      border-bottom: 3px solid transparent;
+      transition: border-color 0.3s ease;
+    }
+    nav a:hover, nav a:focus {
+      border-bottom-color: #ef6c00;
+    }
+ header {
+      background: #ef6c00;
+      color: white;
+      padding: 1rem 1rem;
+      text-align: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+ .word-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: 0.3s;
+    }
+    .word-card:hover {
+      transform: scale(1.02);
+    }
+    .word-info {
+      text-align: left;
+    }
+    .word-info h3 {
+      margin: 0;
+      color: #f77f00;
+    }
+    .word-info p {
+      margin: 0.2rem 0;
+    }
+    .play-button {
+      background: #f77f00;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .play-button:hover {
+      background: #d62828;
+    }
+/* Footer */
+    footer[role="contentinfo"] {
+      background: #4e342e;
+      color: #f9f9f9;
+      text-align: center;
+      padding: 1.5rem 1.5rem;
+      font-size: 0.9rem;
+      user-select: none;
+      letter-spacing: 0.03em;
+      font-weight: 600;
+    }
+    footer a {
+      color: #ffb74d;
+      margin: 0 0.5rem;
+      font-weight: 700;
+      transition: color 0.3s ease;
+    }
+    footer a:hover,
+    footer a:focus {
+      color: #ff6f00;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+ <header role="banner">
+    <div class="container">
+     <img src="img/logo.svg" alt="Judul Website" style="max-height: 80px;" />
+    </div>
+  </header>
+
+  <nav aria-label="Navigasi utama" role="navigation">
+    <a href="index.html">Home</a>
+    <a href="pilihan.html">Kosakata</a>
+    <a href="cerita.html">Cerita Bergambar</a>
+    <a href="audio.html">Audio</a>
+    <a href="quiz.html">Kuis</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="index.html#kontak">Kontak</a>
+  </nav>
+<header>Kosa kata bahasa jawa</header>
+<div class="container">
+<div class="word-card"><div class="word-info"><h3>1. Langit</h3><p><strong>Artinya:</strong> Langit</p></div><button class="play-button" onclick="playAudio('audio/kata_001.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>2. Hujan</h3><p><strong>Artinya:</strong> Udan</p></div><button class="play-button" onclick="playAudio('audio/kata_002.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>3. Matahari</h3><p><strong>Artinya:</strong> Srengenge</p></div><button class="play-button" onclick="playAudio('audio/kata_003.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>4. Bulan</h3><p><strong>Artinya:</strong> Wulan</p></div><button class="play-button" onclick="playAudio('audio/kata_004.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>5. Bintang</h3><p><strong>Artinya:</strong> Lintang</p></div><button class="play-button" onclick="playAudio('audio/kata_005.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>6. Pohon</h3><p><strong>Artinya:</strong> Wit</p></div><button class="play-button" onclick="playAudio('audio/kata_006.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>7. Air</h3><p><strong>Artinya:</strong> Banyu</p></div><button class="play-button" onclick="playAudio('audio/kata_007.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>8. Api</h3><p><strong>Artinya:</strong> Geni</p></div><button class="play-button" onclick="playAudio('audio/kata_008.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>9. Tanah</h3><p><strong>Artinya:</strong> Lempung</p></div><button class="play-button" onclick="playAudio('audio/kata_009.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>10. Angin</h3><p><strong>Artinya:</strong> Angin</p></div><button class="play-button" onclick="playAudio('audio/kata_010.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>11. Rumah</h3><p><strong>Artinya:</strong> Omah</p></div><button class="play-button" onclick="playAudio('audio/kata_011.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>12. Kucing</h3><p><strong>Artinya:</strong> Kucing</p></div><button class="play-button" onclick="playAudio('audio/kata_012.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>13. Anjing</h3><p><strong>Artinya:</strong> Asu</p></div><button class="play-button" onclick="playAudio('audio/kata_013.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>14. Ikan</h3><p><strong>Artinya:</strong> Iwak</p></div><button class="play-button" onclick="playAudio('audio/kata_014.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>15. Burung</h3><p><strong>Artinya:</strong> Manuk</p></div><button class="play-button" onclick="playAudio('audio/kata_015.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>16. Kuda</h3><p><strong>Artinya:</strong> Jaran</p></div><button class="play-button" onclick="playAudio('audio/kata_016.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>17. Ayam</h3><p><strong>Artinya:</strong> Pitèk</p></div><button class="play-button" onclick="playAudio('audio/kata_017.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>18. Domba</h3><p><strong>Artinya:</strong> Wedhus</p></div><button class="play-button" onclick="playAudio('audio/kata_018.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>19. Sapi</h3><p><strong>Artinya:</strong> Sapi</p></div><button class="play-button" onclick="playAudio('audio/kata_019.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>20. Kerbau</h3><p><strong>Artinya:</strong> Banteng</p></div><button class="play-button" onclick="playAudio('audio/kata_020.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>21. Bunga</h3><p><strong>Artinya:</strong> Kembang</p></div><button class="play-button" onclick="playAudio('audio/kata_021.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>22. Daun</h3><p><strong>Artinya:</strong> Godhong</p></div><button class="play-button" onclick="playAudio('audio/kata_022.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>23. Rumput</h3><p><strong>Artinya:</strong> Suled</p></div><button class="play-button" onclick="playAudio('audio/kata_023.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>24. Gunung</h3><p><strong>Artinya:</strong> Gunung</p></div><button class="play-button" onclick="playAudio('audio/kata_024.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>25. Sungai</h3><p><strong>Artinya:</strong> Kali</p></div><button class="play-button" onclick="playAudio('audio/kata_025.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>26. Laut</h3><p><strong>Artinya:</strong> Segara</p></div><button class="play-button" onclick="playAudio('audio/kata_026.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>27. Pasir</h3><p><strong>Artinya:</strong> Wedhi</p></div><button class="play-button" onclick="playAudio('audio/kata_027.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>28. Jalan</h3><p><strong>Artinya:</strong> Dalane</p></div><button class="play-button" onclick="playAudio('audio/kata_028.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>29. Batu</h3><p><strong>Artinya:</strong> Watu</p></div><button class="play-button" onclick="playAudio('audio/kata_029.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>30. Rumah</h3><p><strong>Artinya:</strong> Omah</p></div><button class="play-button" onclick="playAudio('audio/kata_030.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>31. Pintu</h3><p><strong>Artinya:</strong> Lawang</p></div><button class="play-button" onclick="playAudio('audio/kata_031.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>32. Jendela</h3><p><strong>Artinya:</strong> Jendhela</p></div><button class="play-button" onclick="playAudio('audio/kata_032.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>33. Kursi</h3><p><strong>Artinya:</strong> Kursi</p></div><button class="play-button" onclick="playAudio('audio/kata_033.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>34. Meja</h3><p><strong>Artinya:</strong> Meja</p></div><button class="play-button" onclick="playAudio('audio/kata_034.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>35. Buku</h3><p><strong>Artinya:</strong> Buku</p></div><button class="play-button" onclick="playAudio('audio/kata_035.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>36. Pensil</h3><p><strong>Artinya:</strong> Pensil</p></div><button class="play-button" onclick="playAudio('audio/kata_036.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>37. Gunting</h3><p><strong>Artinya:</strong> Gunting</p></div><button class="play-button" onclick="playAudio('audio/kata_037.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>38. Sepatu</h3><p><strong>Artinya:</strong> Sepatu</p></div><button class="play-button" onclick="playAudio('audio/kata_038.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>39. Topi</h3><p><strong>Artinya:</strong> Topi</p></div><button class="play-button" onclick="playAudio('audio/kata_039.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>40. Tas</h3><p><strong>Artinya:</strong> Tas</p></div><button class="play-button" onclick="playAudio('audio/kata_040.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>41. Kunci</h3><p><strong>Artinya:</strong> Kunci</p></div><button class="play-button" onclick="playAudio('audio/kata_041.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>42. Jam</h3><p><strong>Artinya:</strong> Jam</p></div><button class="play-button" onclick="playAudio('audio/kata_042.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>43. Telepon</h3><p><strong>Artinya:</strong> Telpon</p></div><button class="play-button" onclick="playAudio('audio/kata_043.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>44. Komputer</h3><p><strong>Artinya:</strong> Komputer</p></div><button class="play-button" onclick="playAudio('audio/kata_044.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>45. Motor</h3><p><strong>Artinya:</strong> Motor</p></div><button class="play-button" onclick="playAudio('audio/kata_045.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>46. Mobil</h3><p><strong>Artinya:</strong> Mobil</p></div><button class="play-button" onclick="playAudio('audio/kata_046.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>47. Jalan</h3><p><strong>Artinya:</strong> Dalane</p></div><button class="play-button" onclick="playAudio('audio/kata_047.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>48. Sekolah</h3><p><strong>Artinya:</strong> Sekolah</p></div><button class="play-button" onclick="playAudio('audio/kata_048.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>49. Guru</h3><p><strong>Artinya:</strong> Guru</p></div><button class="play-button" onclick="playAudio('audio/kata_049.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>50. Buku</h3><p><strong>Artinya:</strong> Buku</p></div><button class="play-button" onclick="playAudio('audio/kata_050.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>51. Air</h3><p><strong>Artinya:</strong> Banyu</p></div><button class="play-button" onclick="playAudio('audio/kata_051.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>52. Api</h3><p><strong>Artinya:</strong> Geni</p></div><button class="play-button" onclick="playAudio('audio/kata_052.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>53. Angin</h3><p><strong>Artinya:</strong> Angin</p></div><button class="play-button" onclick="playAudio('audio/kata_053.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>54. Pohon</h3><p><strong>Artinya:</strong> Wit</p></div><button class="play-button" onclick="playAudio('audio/kata_054.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>55. Daun</h3><p><strong>Artinya:</strong> Godhong</p></div><button class="play-button" onclick="playAudio('audio/kata_055.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>56. Bunga</h3><p><strong>Artinya:</strong> Kembang</p></div><button class="play-button" onclick="playAudio('audio/kata_056.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>57. Buah</h3><p><strong>Artinya:</strong> Woh</p></div><button class="play-button" onclick="playAudio('audio/kata_057.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>58. Kucing</h3><p><strong>Artinya:</strong> Kucing</p></div><button class="play-button" onclick="playAudio('audio/kata_058.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>59. Anjing</h3><p><strong>Artinya:</strong> Asu</p></div><button class="play-button" onclick="playAudio('audio/kata_059.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>60. Burung</h3><p><strong>Artinya:</strong> Manuk</p></div><button class="play-button" onclick="playAudio('audio/kata_060.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>61. Ikan</h3><p><strong>Artinya:</strong> Iwak</p></div><button class="play-button" onclick="playAudio('audio/kata_061.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>62. Sapi</h3><p><strong>Artinya:</strong> Sapi</p></div><button class="play-button" onclick="playAudio('audio/kata_062.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>63. Kuda</h3><p><strong>Artinya:</strong> Jaran</p></div><button class="play-button" onclick="playAudio('audio/kata_063.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>64. Ayam</h3><p><strong>Artinya:</strong> Pitik</p></div><button class="play-button" onclick="playAudio('audio/kata_064.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>65. Telur</h3><p><strong>Artinya:</strong> Endhog</p></div><button class="play-button" onclick="playAudio('audio/kata_065.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>66. Makanan</h3><p><strong>Artinya:</strong> Panganan</p></div><button class="play-button" onclick="playAudio('audio/kata_066.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>67. Minuman</h3><p><strong>Artinya:</strong> Omben-omben</p></div><button class="play-button" onclick="playAudio('audio/kata_067.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>68. Ibu</h3><p><strong>Artinya:</strong> Ibu</p></div><button class="play-button" onclick="playAudio('audio/kata_068.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>69. Ayah</h3><p><strong>Artinya:</strong> Bapak</p></div><button class="play-button" onclick="playAudio('audio/kata_069.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>70. Anak</h3><p><strong>Artinya:</strong> Bocah</p></div><button class="play-button" onclick="playAudio('audio/kata_070.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>71. Kakak</h3><p><strong>Artinya:</strong> Mas</p></div><button class="play-button" onclick="playAudio('audio/kata_071.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>72. Kakak</h3><p><strong>Artinya:</strong> Mbak</p></div><button class="play-button" onclick="playAudio('audio/kata_072.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>73. Adik</h3><p><strong>Artinya:</strong> Adhi</p></div><button class="play-button" onclick="playAudio('audio/kata_073.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>74. Teman</h3><p><strong>Artinya:</strong> Kanca</p></div><button class="play-button" onclick="playAudio('audio/kata_074.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>75. Rumah sakit</h3><p><strong>Artinya:</strong> Rumah sakit</p></div><button class="play-button" onclick="playAudio('audio/kata_075.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>76. Polisi</h3><p><strong>Artinya:</strong> Polisi</p></div><button class="play-button" onclick="playAudio('audio/kata_076.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>77. Dokter</h3><p><strong>Artinya:</strong> Dokter</p></div><button class="play-button" onclick="playAudio('audio/kata_077.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>78. Sekolah</h3><p><strong>Artinya:</strong> Sekolah</p></div><button class="play-button" onclick="playAudio('audio/kata_078.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>79. Buku</h3><p><strong>Artinya:</strong> Buku</p></div><button class="play-button" onclick="playAudio('audio/kata_079.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>80. Pulpen</h3><p><strong>Artinya:</strong> Pen</p></div><button class="play-button" onclick="playAudio('audio/kata_080.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>81. Guru</h3><p><strong>Artinya:</strong> Guru</p></div><button class="play-button" onclick="playAudio('audio/kata_081.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>82. Murid</h3><p><strong>Artinya:</strong> Murid</p></div><button class="play-button" onclick="playAudio('audio/kata_082.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>83. Jalan</h3><p><strong>Artinya:</strong> Dalan</p></div><button class="play-button" onclick="playAudio('audio/kata_083.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>84. Mobil</h3><p><strong>Artinya:</strong> Mobil</p></div><button class="play-button" onclick="playAudio('audio/kata_084.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>85. Sepeda</h3><p><strong>Artinya:</strong> Pit</p></div><button class="play-button" onclick="playAudio('audio/kata_085.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>86. Kereta api</h3><p><strong>Artinya:</strong> Sepur</p></div><button class="play-button" onclick="playAudio('audio/kata_086.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>87. Pesawat</h3><p><strong>Artinya:</strong> Pesawat</p></div><button class="play-button" onclick="playAudio('audio/kata_087.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>88. Kapal</h3><p><strong>Artinya:</strong> Prahu</p></div><button class="play-button" onclick="playAudio('audio/kata_088.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>89. Pasar</h3><p><strong>Artinya:</strong> Pasar</p></div><button class="play-button" onclick="playAudio('audio/kata_089.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>90. Toko</h3><p><strong>Artinya:</strong> Toko</p></div><button class="play-button" onclick="playAudio('audio/kata_090.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>91. Uang</h3><p><strong>Artinya:</strong> Dhuwit</p></div><button class="play-button" onclick="playAudio('audio/kata_091.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>92. Makan</h3><p><strong>Artinya:</strong> Mangan</p></div><button class="play-button" onclick="playAudio('audio/kata_092.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>93. Minum</h3><p><strong>Artinya:</strong> Ngombe</p></div><button class="play-button" onclick="playAudio('audio/kata_093.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>94. Tidur</h3><p><strong>Artinya:</strong> Turu</p></div><button class="play-button" onclick="playAudio('audio/kata_094.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>95. Bangun</h3><p><strong>Artinya:</strong> Tangia</p></div><button class="play-button" onclick="playAudio('audio/kata_095.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>96. Pergi</h3><p><strong>Artinya:</strong> Lunga</p></div><button class="play-button" onclick="playAudio('audio/kata_096.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>97. Datang</h3><p><strong>Artinya:</strong> Teka</p></div><button class="play-button" onclick="playAudio('audio/kata_097.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>98. Lihat</h3><p><strong>Artinya:</strong> Ndelok</p></div><button class="play-button" onclick="playAudio('audio/kata_098.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>99. Dengar</h3><p><strong>Artinya:</strong> Krungu</p></div><button class="play-button" onclick="playAudio('audio/kata_099.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>100. Bicara</h3><p><strong>Artinya:</strong> Omong</p></div><button class="play-button" onclick="playAudio('audio/kata_100.mp3')"><span>🔊</span></button></div><div class="word-card"><div class="word-info"><h3>101. Tulis</h3><p><strong>Artinya:</strong> Nulis</p></div><button class="play-button" onclick="playAudio('audio/kata_101.mp3')"><span>🔊</span></button></div></div>
+<script>
+function playAudio(filename) {
+  const audio = new Audio(filename);
+  audio.play();
+}
+</script>
+</div>
+<footer role="contentinfo">
+    &copy; 2025 Belajar Bahasa Jawa. All rights reserved.
+    <br />
+    <a href="#kosakata">Kosakata</a> | <a href="#cerita">Cerita</a> | <a href="#kuis">Kuis</a> | <a href="#kontak">Kontak</a>
+  </footer>
+
+</body>
+</html>
+

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="jv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Belajar Bahasa Jawa - Interaktif & Seru untuk Anak SD</title>
+  <meta name="description" content="Website belajar Bahasa Jawa interaktif untuk anak SD dengan kosakata, cerita bergambar, audio, dan kuis." />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fafafa;
+      color: #2a2a2a;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    a {
+      color: #ef6c00;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    a:hover, a:focus {
+      color: #d84315;
+      outline: none;
+    }
+    header[role="banner"] {
+      background-color: #ef6c00;
+      color: white;
+      padding: 1.8rem 1.5rem;
+      font-size: 1.9rem;
+      font-weight: 900;
+      text-align: center;
+      letter-spacing: 2px;
+      user-select: none;
+      box-shadow: 0 4px 8px rgba(239,108,0,0.3);
+    }
+      nav[role="navigation"] {
+      background-color: #fff3e0;
+      display: flex;
+      justify-content: center;
+      gap: 2.4rem;
+      padding: 1rem 0;
+      font-weight: 600;
+      font-size: 1.05rem;
+      box-shadow: 0 2px 6px rgba(239,108,0,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      padding: 0.5rem 0;
+      border-bottom: 3px solid transparent;
+      transition: border-color 0.3s ease;
+    }
+    nav a:hover, nav a:focus {
+      border-bottom-color: #ef6c00;
+    }
+ header {
+      background: #ef6c00;
+      color: white;
+      padding: 1rem 1rem;
+      text-align: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .quiz-container {
+      max-width: 700px;
+      margin: 0 auto;
+      animation: fadeContainer 1s ease-in-out;
+    }
+
+    .quiz-question {
+      background: #fff;
+      border-radius: 16px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      animation: fadeInUp 0.7s ease both;
+    }
+
+    .quiz-question p {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+      color: #333;
+    }
+
+    .quiz-question button {
+      display: block;
+      width: 100%;
+      padding: 0.75rem;
+      margin: 0.5rem 0;
+      border: none;
+      border-radius: 12px;
+      font-size: 1rem;
+      background-color: #fcbf49;
+      color: #333;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .quiz-question button:hover {
+      background-color: #f77f00;
+      color: #fff;
+      transform: scale(1.02);
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeContainer {
+      from {
+        opacity: 0;
+        transform: scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+/* Footer */
+    footer[role="contentinfo"] {
+      background: #4e342e;
+      color: #f9f9f9;
+      text-align: center;
+      padding: 1.5rem 1.5rem;
+      font-size: 0.9rem;
+      user-select: none;
+      letter-spacing: 0.03em;
+      font-weight: 600;
+    }
+    footer a {
+      color: #ffb74d;
+      margin: 0 0.5rem;
+      font-weight: 700;
+      transition: color 0.3s ease;
+    }
+    footer a:hover,
+    footer a:focus {
+      color: #ff6f00;
+      outline: none;
+    }
+
+  </style>
+</head>
+<body>
+  </style>
+</head>
+<body>
+  <header role="banner">
+    <div class="container">
+     <img src="img/logo.svg" alt="Judul Website" style="max-height: 80px;" />
+    </div>
+  </header>
+  <nav aria-label="Navigasi utama" role="navigation">
+    <a href="index.html">Home</a>
+    <a href="kosakata.html">Kosakata</a>
+    <a href="cerita.html">Cerita Bergambar</a>
+    <a href="audio.html">Audio</a>
+    <a href="quiz.html">Kuis</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="index.html#kontak">Kontak</a>
+  </nav>
+</head>
+<body>
+<header>Kuis Bahasa Jawa</header>
+  <div class="quiz-container" id="quiz-container"></div>
+
+  <script>
+    const daftarKata = [
+      ["Langit", "Langi"], ["Hujan", "Udan"], ["Matahari", "Srengenge"], ["Bulan", "Wulan"],
+      ["Bintang", "Lintang"], ["Pohon", "Wit"], ["Air", "Banyu"], ["Api", "Geni"],
+      ["Tanah", "Lempung"], ["Angin", "Angin"], ["Rumah", "Omah"], ["Kucing", "Kucing"],
+      ["Anjing", "Asu"], ["Ikan", "Iwak"], ["Burung", "Manuk"], ["Kuda", "Jaran"],
+      ["Ayam", "Pitèk"], ["Domba", "Wedhus"], ["Sapi", "Sapi"], ["Kerbau", "Banteng"],
+      ["Bunga", "Kembang"], ["Daun", "Godhong"], ["Rumput", "Suled"], ["Gunung", "Gunung"],
+      ["Sungai", "Kali"], ["Laut", "Segara"], ["Pasir", "Wedhi"], ["Jalan", "Dalane"],
+      ["Batu", "Watu"], ["Pintu", "Lawang"], ["Jendela", "Jendhela"], ["Kursi", "Kursi"],
+      ["Meja", "Meja"], ["Buku", "Buku"], ["Pensil", "Pensil"], ["Gunting", "Gunting"],
+      ["Sepatu", "Sepatu"], ["Topi", "Topi"], ["Tas", "Tas"], ["Kunci", "Kunci"],
+      ["Jam", "Jam"], ["Telepon", "Telpon"], ["Komputer", "Komputer"], ["Motor", "Motor"],
+      ["Mobil", "Mobil"], ["Sekolah", "Sekolah"], ["Guru", "Guru"], ["Pulpen", "Pen"],
+      ["Murid", "Murid"], ["Buah", "Woh"], ["Telur", "Endhog"], ["Makanan", "Panganan"],
+      ["Minuman", "Omben-omben"], ["Ibu", "Ibu"], ["Ayah", "Bapak"], ["Anak", "Bocah"],
+      ["Kakak", "Mas"], ["Adik", "Adhi"], ["Teman", "Kanca"], ["Rumah sakit", "Rumah sakit"],
+      ["Polisi", "Polisi"], ["Dokter", "Dokter"], ["Sepeda", "Pit"], ["Kereta api", "Sepur"],
+      ["Pesawat", "Pesawat"], ["Kapal", "Prahu"], ["Pasar", "Pasar"], ["Toko", "Toko"],
+      ["Uang", "Dhuwit"], ["Makan", "Mangan"], ["Minum", "Ngombe"], ["Tidur", "Turu"],
+      ["Bangun", "Tangia"], ["Pergi", "Lunga"], ["Datang", "Teka"], ["Lihat", "Ndelok"],
+      ["Dengar", "Krungu"], ["Bicara", "Omong"], ["Tulis", "Nulis"], ["Suara", "Swara"],
+      ["Belajar", "Sinau"], ["Main", "Dolanan"], ["Menangis", "Nangis"], ["Tertawa", "Guyu"],
+      ["Buka", "Mbukak"], ["Tutup", "Nutup"], ["Cepat", "Cepet"], ["Lambat", "Alon"],
+      ["Tinggi", "Dhuwur"], ["Pendek", "Cendhak"], ["Lapar", "Luwe"], ["Haus", "Ngelak"],
+      ["Panas", "Panas"], ["Dingin", "Adhem"], ["Putih", "Putih"], ["Hitam", "Irem"],
+      ["Merah", "Abang"], ["Biru", "Biru"], ["Kuning", "Kuning"], ["Hijau", "Ijo"]
+    ];
+
+    function getRandomOptions(correct, index) {
+      let options = [correct];
+      while (options.length < 4) {
+        let random = daftarKata[Math.floor(Math.random() * daftarKata.length)][1];
+        if (!options.includes(random)) options.push(random);
+      }
+      return options.sort(() => Math.random() - 0.5);
+    }
+
+    const container = document.getElementById("quiz-container");
+    daftarKata.forEach(([indo, jawa], idx) => {
+      const div = document.createElement("div");
+      div.className = "quiz-question";
+      const opsi = getRandomOptions(jawa, idx);
+      div.innerHTML = `
+        <p>${idx + 1}. Apa arti kata "${indo}" dalam bahasa Jawa?</p>
+        ${opsi.map(opt => `<button onclick=\"checkAnswer(this, '${jawa}')\">${opt}</button>`).join('')}
+      `;
+      container.appendChild(div);
+    });
+
+    function checkAnswer(button, correctAnswer) {
+      const selected = button.textContent.trim();
+      const buttons = button.parentElement.querySelectorAll('button');
+      buttons.forEach(btn => {
+        btn.disabled = true;
+        if (btn.textContent.trim() === correctAnswer) {
+          btn.style.backgroundColor = '#90be6d';
+          btn.style.color = '#fff';
+        } else {
+          btn.style.backgroundColor = '#f94144';
+          btn.style.color = '#fff';
+        }
+      });
+    }
+  </script>
+<footer role="contentinfo">
+    &copy; 2025 Belajar Bahasa Jawa. All rights reserved.
+    <br />
+    <a href="#kosakata">Kosakata</a> | <a href="#cerita">Cerita</a> | <a href="#kuis">Kuis</a> | <a href="#kontak">Kontak</a>
+  </footer>
+
+</body>
+</html>

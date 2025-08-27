@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="jv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Belajar Bahasa Jawa - Interaktif & Seru untuk Anak SD</title>
+  <meta name="description" content="Website belajar Bahasa Jawa interaktif untuk anak SD dengan kosakata, cerita bergambar, audio, dan kuis." />
+  <style>
+    /* Reset dasar */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fafafa;
+      color: #2a2a2a;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      scroll-behavior: smooth;
+    }
+    a {
+      color: #ef6c00;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    a:hover, a:focus {
+      color: #d84315;
+      outline: none;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+    }
+    h1, h2, h3 {
+      margin-top: 0;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    p {
+      margin-bottom: 1rem;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Header */
+   header[role="banner"] {
+  background-color: #ef6c00;
+  color: white;
+  padding: 1.8rem 1.5rem;
+  font-size: 1.9rem;
+  font-weight: 900;
+  text-align: center;
+  letter-spacing: 2px;
+  user-select: none;
+  box-shadow: 0 4px 8px rgba(239,108,0,0.3);
+}
+
+    /* Navigation */
+    nav[role="navigation"] {
+      background-color: #fff3e0;
+      display: flex;
+      justify-content: center;
+      gap: 2.4rem;
+      padding: 1rem 0;
+      font-weight: 600;
+      font-size: 1.05rem;
+      box-shadow: 0 2px 6px rgba(239,108,0,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      padding: 0.5rem 0;
+      border-bottom: 3px solid transparent;
+      transition: border-color 0.3s ease;
+    }
+    nav a:hover,
+    nav a:focus {
+      border-bottom-color: #ef6c00;
+      outline-offset: 3px;
+      outline-color: #ef6c00;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 3rem 1.5rem 5rem;
+      gap: 2rem;
+      flex-wrap: wrap;
+      background: linear-gradient(135deg, #ffcc80, #ffb74d);
+      border-radius: 18px;
+      margin: 2rem auto;
+      box-shadow: 0 10px 25px rgba(255, 183, 77, 0.3);
+    }
+    .hero-text {
+      flex: 1 1 380px;
+      color: #4e342e;
+    }
+    .hero-text h1 {
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.12);
+    }
+    .hero-text p {
+      font-size: 1.25rem;
+      margin-bottom: 2rem;
+      font-weight: 600;
+    }
+    .hero-text button {
+      background-color: #d84315;
+      color: white;
+      font-weight: 700;
+      border: none;
+      padding: 1rem 2.5rem;
+      border-radius: 40px;
+      cursor: pointer;
+      font-size: 1.1rem;
+      box-shadow: 0 6px 15px rgba(216,67,21,0.6);
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .hero-text button:hover,
+    .hero-text button:focus {
+      background-color: #bf360c;
+      outline: none;
+      box-shadow: 0 8px 20px rgba(191,54,12,0.75);
+    }
+    .hero-image {
+      flex: 1 1 380px;
+      max-width: 480px;
+      user-select: none;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+      border-radius: 16px;
+    }
+
+    /* Features Section */
+    .features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.8rem;
+  margin: 3rem auto 5rem;
+  max-width: 1000px;
+  padding: 0 1rem;
+}
+
+    .feature-card {
+      background: white;
+      border-radius: 16px;
+      padding: 1.8rem 1.6rem;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.07);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: default;
+      user-select: none;
+    }
+    .feature-card:hover,
+    .feature-card:focus {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+      outline: none;
+    }
+    .feature-icon {
+      font-size: 2.8rem;
+      margin-bottom: 1.1rem;
+      color: #ef6c00;
+      user-select: none;
+    }
+    .feature-title {
+      font-size: 1.4rem;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+      color: #bf360c;
+    }
+    .feature-desc {
+      font-size: 1rem;
+      color: #5d4037;
+      line-height: 1.4;
+    }
+
+    /* About Section */
+    .about {
+      background: white;
+      max-width: 720px;
+      margin: 0 auto 5rem;
+      padding: 2rem 2.2rem;
+      border-radius: 18px;
+      box-shadow: 0 10px 28px rgba(255,183,77,0.2);
+      text-align: center;
+      color: #4e342e;
+    }
+    .about h2 {
+      font-size: 2.4rem;
+      margin-bottom: 1rem;
+      font-weight: 800;
+    }
+    .about p {
+      font-size: 1.15rem;
+      font-weight: 600;
+      line-height: 1.6;
+      margin-bottom: 0;
+      user-select: text;
+    }
+
+    /* Testimonials Section */
+    .testimonials {
+      max-width: 960px;
+      margin: 0 auto 5rem;
+      padding: 0 1rem;
+    }
+    .testimonials h2 {
+      font-size: 2.4rem;
+      margin-bottom: 2rem;
+      text-align: center;
+      font-weight: 800;
+      color: #bf360c;
+    }
+    .testimonial-cards {
+      display: grid;
+      gap: 1.8rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    blockquote.testimonial {
+      background: #fff3e0;
+      border-radius: 14px;
+      padding: 1.8rem 1.6rem;
+      box-shadow: 0 6px 18px rgba(239,108,0,0.15);
+      font-style: italic;
+      font-size: 1rem;
+      color: #6d4c41;
+      user-select: none;
+      position: relative;
+      cursor: default;
+      outline-offset: 4px;
+    }
+    blockquote.testimonial:focus {
+      outline: 3px solid #ef6c00;
+      outline-offset: 4px;
+    }
+    .testimonial-footer {
+      display: block;
+      margin-top: 1.1rem;
+      font-weight: 700;
+      font-style: normal;
+      color: #d84315;
+      user-select: text;
+      text-align: right;
+    }
+
+    /* Newsletter Section */
+    .newsletter {
+      background: #ef6c00;
+      color: white;
+      max-width: 720px;
+      margin: 0 auto 6rem;
+      border-radius: 20px;
+      padding: 2.5rem 2rem;
+      box-shadow: 0 12px 30px rgba(239,108,0,0.6);
+      text-align: center;
+    }
+    .newsletter h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+    .newsletter p {
+      font-weight: 600;
+      margin-bottom: 2rem;
+      font-size: 1.1rem;
+      user-select: text;
+    }
+    .newsletter form {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .newsletter input[type="email"] {
+      flex-grow: 1;
+      min-width: 240px;
+      padding: 0.85rem 1.4rem;
+      border-radius: 50px;
+      border: none;
+      font-size: 1rem;
+      outline-offset: 3px;
+      transition: box-shadow 0.3s ease;
+    }
+    .newsletter input[type="email"]:focus {
+      box-shadow: 0 0 8px 2px rgba(255, 140, 0, 0.7);
+      outline: none;
+    }
+    .newsletter button {
+      background-color: #d84315;
+      color: white;
+      font-weight: 700;
+      border: none;
+      padding: 0.85rem 2.5rem;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 6px 18px rgba(216,67,21,0.8);
+    }
+    .newsletter button:hover,
+    .newsletter button:focus {
+      background-color: #bf360c;
+      outline: none;
+      box-shadow: 0 8px 25px rgba(191,54,12,0.85);
+    }
+
+    /* Contact Section */
+    .contact {
+      background: white;
+      max-width: 680px;
+      margin: 0 auto 4rem;
+      padding: 2rem 2rem;
+      border-radius: 18px;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.07);
+      text-align: center;
+      user-select: text;
+    }
+    .contact h2 {
+      color: #ef6c00;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      font-weight: 800;
+    }
+    .contact p {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      color: #4e342e;
+      font-weight: 600;
+    }
+    .contact a {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #d84315;
+      margin: 0 0.8rem;
+      display: inline-block;
+      transition: color 0.3s ease;
+    }
+    .contact a:hover,
+    .contact a:focus {
+      color: #ef6c00;
+      outline: none;
+    }
+
+    /* Footer */
+    footer[role="contentinfo"] {
+      background: #4e342e;
+      color: #f9f9f9;
+      text-align: center;
+      padding: 1.5rem 1.5rem;
+      font-size: 0.9rem;
+      user-select: none;
+      letter-spacing: 0.03em;
+      font-weight: 600;
+    }
+    footer a {
+      color: #ffb74d;
+      margin: 0 0.5rem;
+      font-weight: 700;
+      transition: color 0.3s ease;
+    }
+    footer a:hover,
+    footer a:focus {
+      color: #ff6f00;
+      outline: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 720px) {
+      .hero {
+        flex-direction: column;
+        padding-bottom: 3rem;
+      }
+      .hero-text h1 {
+        font-size: 2.2rem;
+      }
+      .hero-text button {
+        width: 100%;
+        max-width: 320px;
+      }
+      .hero-image {
+        max-width: 100%;
+        margin-top: 1.8rem;
+      }
+      nav[role="navigation"] {
+        gap: 1.2rem;
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header role="banner">
+    <div class="container">
+     <img src="img/logo.svg" alt="Judul Website" style="max-height: 80px;" />
+    </div>
+  </header>
+
+ <nav role="navigation" aria-label="Navigasi utama">
+  <a href="index.html" tabindex="0">Home</a>
+  <a href="pilihan.html" tabindex="0">Kosakata</a>
+  <a href="cerita.html" tabindex="0">Cerita Bergambar</a>
+  <a href="audio.html" tabindex="0">Audio</a>
+  <a href="quiz.html" tabindex="0">Kuis</a>
+  <a href=""index.html#tentang" tabindex="0">Tentang</a>
+  <a href="#kontak" tabindex="0">Kontak</a>
+</nav>
+  <section class="hero" aria-label="Sambutan dan penjelasan aplikasi">
+    <div class="hero-text">
+      <h1>Belajar Bahasa Jawa Jadi Mudah & Menyenangkan</h1>
+      <p>Website ini dirancang khusus untuk anak SD agar bisa belajar Bahasa Jawa dengan cara yang interaktif dan menarik melalui kosakata, cerita bergambar, audio, dan kuis seru.</p>
+      <button type="button" aria-label="Mulai belajar sekarang"><a href="pilihan.html"> Mulai Belajar</button></a>
+    </div>
+    <img src=img/jawa.png alt="Ilustrasi anak-anak belajar bahasa dengan gembira" class="hero-image" />
+  </section>
+
+ <section id="kosakata" class="container" aria-labelledby="kosakata-title">
+  <h2 id="kosakata-title" style="text-align:center; margin-bottom:2rem; color:#d84315;">Fitur Kosakata Lengkap</h2>
+  <div class="features">
+<article class="feature-card" tabindex="0" role="article" aria-label="Audio Interaktif">
+  <div class="feature-icon" aria-hidden="true">🔊</div>
+  <h3 class="feature-title">Audio Interaktif</h3>
+  <p class="feature-desc">Dengarkan pengucapan kosakata Bahasa Jawa yang jelas dan benar untuk membantu anak belajar dengan lebih efektif.</p>
+</article>
+    <article class="feature-card" tabindex="0" role="article" aria-label="Kosakata lengkap dengan gambar dan audio">
+      <div class="feature-icon" aria-hidden="true">📚</div>
+      <h3 class="feature-title">Kosakata Lengkap</h3>
+      <p class="feature-desc">Belajar ribuan kosakata bahasa Jawa lengkap dengan gambar ilustrasi dan audio pengucapan yang jelas.</p>
+    </article>
+    <article class="feature-card" tabindex="0" role="article" aria-label="Cerita bergambar menarik dan edukatif">
+      <div class="feature-icon" aria-hidden="true">📖</div>
+      <h3 class="feature-title">Cerita Bergambar</h3>
+      <p class="feature-desc">Nikmati cerita-cerita bergambar yang menarik dan mudah dipahami untuk memperkaya kosakata anak.</p>
+    </article>
+    <article class="feature-card" tabindex="0" role="article" aria-label="Kuis interaktif untuk menguji pemahaman bahasa">
+      <div class="feature-icon" aria-hidden="true">🧩</div>
+      <h3 class="feature-title">Kuis Interaktif</h3>
+      <p class="feature-desc">Kuis seru dan interaktif yang membantu anak menguji dan memperkuat pemahaman Bahasa Jawa mereka.</p>
+    </article>
+  </div>
+</section>
+
+  <section id="cerita" class="about" aria-labelledby="tentang-title">
+    <h2 id="tentang-title">Tentang Website Ini</h2>
+    <p>Website ini dibuat untuk membantu anak-anak SD belajar Bahasa Jawa dengan metode yang interaktif, menyenangkan, dan mudah diakses baik secara online maupun offline. Semua materi dikemas dengan ilustrasi dan suara yang mendukung proses belajar anak agar makin efektif dan menarik.</p>
+  </section>
+
+  <section id="testimonials" class="testimonials" aria-label="Testimoni pengguna">
+    <h2>Testimoni Pengguna</h2>
+    <div class="testimonial-cards">
+      <blockquote class="testimonial" tabindex="0">
+        “Anak saya jadi lebih semangat belajar bahasa Jawa, terutama karena ada audio dan gambarnya yang lucu!”
+        <footer class="testimonial-footer">- Ibu Rina, Surakarta</footer>
+      </blockquote>
+      <blockquote class="testimonial" tabindex="0">
+        “Kuis interaktifnya seru dan bikin anak saya makin paham kosakata bahasa Jawa dengan cepat.”
+        <footer class="testimonial-footer">- Bapak Joko, Yogyakarta</footer>
+      </blockquote>
+      <blockquote class="testimonial" tabindex="0">
+        “Cerita bergambarnya sangat menarik dan membantu anak saya mengenal budaya Jawa lebih dekat.”
+        <footer class="testimonial-footer">- Sari, Guru SD</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="newsletter" aria-label="Berlangganan berita terbaru">
+    <h2>Berlangganan untuk Update Terbaru</h2>
+    <p>Dapatkan notifikasi materi baru dan fitur terbaru langsung ke email Anda.</p>
+    <form action="#" method="post" aria-label="Form berlangganan newsletter">
+      <input
+        type="email"
+        name="email"
+        aria-required="true"
+        placeholder="Masukkan email Anda"
+        autocomplete="email"
+        required
+      />
+      <button type="submit" aria-label="Daftar berlangganan">Daftar</button>
+    </form>
+  </section>
+
+  <section id="kontak" class="contact" aria-labelledby="kontak-title">
+    <h2 id="kontak-title">Kontak Kami</h2>
+    <p>Untuk pertanyaan, saran, atau kerja sama, silakan hubungi kami:</p>
+    <p>Email: <a href="mailto:info@bahasajawa.com">info@bahasajawa.com</a></p>
+    <p>Telepon: <a href="tel:+628123456789">+62 812-3456-789</a></p>
+  </section>
+
+  <footer role="contentinfo">
+    &copy; 2025 Belajar Bahasa Jawa. All rights reserved.
+    <br />
+    <a href="#kosakata">Kosakata</a> | <a href="#cerita">Cerita</a> | <a href="#kuis">Kuis</a> | <a href="#kontak">Kontak</a>
+  </footer>
+
+</body>
+</html>

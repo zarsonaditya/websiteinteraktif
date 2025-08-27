@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="jv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Belajar Bahasa Jawa - Interaktif & Seru untuk Anak SD</title>
+  <meta name="description" content="Website belajar Bahasa Jawa interaktif untuk anak SD dengan kosakata, cerita bergambar, audio, dan kuis." />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fafafa;
+      color: #2a2a2a;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    a {
+      color: #ef6c00;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    a:hover, a:focus {
+      color: #d84315;
+      outline: none;
+    }
+    header[role="banner"] {
+      background-color: #ef6c00;
+      color: white;
+      padding: 1.8rem 1.5rem;
+      font-size: 1.9rem;
+      font-weight: 900;
+      text-align: center;
+      letter-spacing: 2px;
+      user-select: none;
+      box-shadow: 0 4px 8px rgba(239,108,0,0.3);
+    }
+    nav[role="navigation"] {
+      background-color: #fff3e0;
+      display: flex;
+      justify-content: center;
+      gap: 2.4rem;
+      padding: 1rem 0;
+      font-weight: 600;
+      font-size: 1.05rem;
+      box-shadow: 0 2px 6px rgba(239,108,0,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      padding: 0.5rem 0;
+      border-bottom: 3px solid transparent;
+      transition: border-color 0.3s ease;
+    }
+    nav a:hover, nav a:focus {
+      border-bottom-color: #ef6c00;
+    }
+ header {
+      background: #ef6c00;
+      color: white;
+      padding: 1rem 1rem;
+      text-align: center;
+      font-size: 1.5rem;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+ .word-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: 0.3s;
+    }
+    .word-card:hover {
+      transform: scale(1.02);
+    }
+    .word-info {
+      text-align: left;
+    }
+    .word-info h3 {
+      margin: 0;
+      color: #f77f00;
+    }
+    .word-info p {
+      margin: 0.2rem 0;
+    }
+    .play-button {
+      background: #f77f00;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .play-button:hover {
+      background: #d62828;
+    }
+/* Footer */
+    footer[role="contentinfo"] {
+      background: #4e342e;
+      color: #f9f9f9;
+      text-align: center;
+      padding: 1.5rem 1.5rem;
+      font-size: 0.9rem;
+      user-select: none;
+      letter-spacing: 0.03em;
+      font-weight: 600;
+    }
+    footer a {
+      color: #ffb74d;
+      margin: 0 0.5rem;
+      font-weight: 700;
+      transition: color 0.3s ease;
+    }
+    footer a:hover,
+    footer a:focus {
+      color: #ff6f00;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+ <header role="banner">
+    <div class="container">
+     <img src="img/logo.svg" alt="Judul Website" style="max-height: 80px;" />
+    </div>
+  </header>
+  <nav aria-label="Navigasi utama" role="navigation">
+    <a href="index.html">Home</a>
+    <a href="pilihan.html">Kosakata</a>
+    <a href="cerita.html">Cerita Bergambar</a>
+    <a href="audio.html">Audio</a>
+    <a href="quiz.html">Kuis</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="index.html#kontak">Kontak</a>
+  </nav>
+ <header>Kosakata bahasa jawa krama</header>
+  <div class="container">
+    <script>
+      const kosakata = [
+        ["Langit", "Langit"], ["Hujan", "Hujan"], ["Matahari", "Srêngêngan"], ["Bulan", "Rêm bulan"],
+        ["Bintang", "Lintang"], ["Pohon", "Wit"], ["Air", "Toya"], ["Api", "Gêni"], ["Tanah", "Lêmpung"], ["Angin", "Angin"],
+        ["Rumah", "Griya"], ["Kucing", "Kucing"], ["Anjing", "Sêgawon"], ["Ikan", "Sato seganten"], ["Burung", "Kèwan mabur"],
+        ["Kuda", "Kêbo jaran"], ["Ayam", "Pitik"], ["Domba", "Kambing"], ["Sapi", "Sapi"], ["Kerbau", "Bantèng"],
+        ["Bunga", "Kembang"], ["Daun", "Ron"], ["Serangga", "Suleten"], ["Gunung", "Gunung"], ["Sungai", "Kali"],
+        ["Laut", "Seganten"], ["Pasir", "Sêdhu"], ["Jalan", "Marganipun"], ["Batu", "Batu"], ["Rumah", "Griya"],
+        ["Pintu", "Kori"], ["Jendela", "Gribig"], ["Kursi", "Pasekan"], ["Meja", "Meja"], ["Buku", "Serat"],
+        ["Pensil", "Pèncil"], ["Gunting", "Gunting"], ["Sepatu", "Cèpèl"], ["Topi", "Kopiyah"], ["Tas", "Tas"],
+        ["Kunci", "Konci"], ["Jam", "Arloji"], ["Telepon", "Telepon"], ["Komputer", "Komputer"], ["Motor", "Montor"],
+        ["Mobil", "Montor mobil"], ["Jalan", "Marganipun"], ["Sekolah", "Sekolahan"], ["Guru", "Guru"], ["Buku", "Serat"],
+        ["Air", "Toya"], ["Api", "Gêni"], ["Angin", "Angin"], ["Pohon", "Wit"], ["Daun", "Ron"],
+        ["Bunga", "Kembang"], ["Buah", "Buwah"], ["Kucing", "Kucing"], ["Anjing", "Sêgawon"], ["Burung", "Kèwan mabur"],
+        ["Ikan", "Sato seganten"], ["Sapi", "Sapi"], ["Kuda", "Kêbo jaran"], ["Ayam", "Pitik"], ["Telur", "Têluran"],
+        ["Makanan", "Dhaharan"], ["Minuman", "Unjukan"], ["Ibu", "Biyung"], ["Bapak", "Rama"], ["Anak", "Lare"],
+        ["Kakak laki-laki", "Rama Kakang"], ["Kakak perempuan", "Rama Mbakyu"], ["Adik", "Rama Adhi"], ["Teman", "Rencang"], ["Rumah sakit", "Griya Sakit"],
+        ["Polisi", "Polisi"], ["Dokter", "Dhokter"], ["Sekolah", "Sekolahan"], ["Buku", "Serat"], ["Pulpen", "Pen"],
+        ["Guru", "Guru"], ["Murid", "Siswa"], ["Jalan", "Margi"], ["Mobil", "Montor mobil"], ["Sepeda", "Sèpèda"],
+        ["Kereta", "Kreta"], ["Pesawat", "Pesawat"], ["Perahu", "Prau"], ["Pasar", "Peken"], ["Toko", "Toko"],
+        ["Uang", "Arta"], ["Makan", "Dhahar"], ["Minum", "Ngunjuk"], ["Tidur", "Tilem"], ["Bangun", "Tangèk"],
+        ["Pergi", "Tindhak"], ["Datang", "Rawuh"], ["Melihat", "Mirsani"], ["Mendengar", "Mampirsani"], ["Berbicara", "Ngendika"],
+        ["Menulis", "Nyerat"]
+      ];
+
+      for (let i = 0; i < kosakata.length; i++) {
+        const [indo, kromo] = kosakata[i];
+        document.write(`
+          <div class="word-card">
+            <div class="word-info">
+              <h3>${i + 1}. ${indo}</h3>
+              <p><strong>Krama:</strong> ${kromo}</p>
+            </div>
+            <button class="play-button" onclick="playAudio('audio_2/word_${String(i+1).padStart(3,'0')}.mp3')">🔊</button>
+          </div>
+        `);
+      }
+
+      function playAudio(file) {
+        const audio = new Audio(file);
+        audio.play();
+      }
+    </script>
+  </div>
+<footer role="contentinfo">
+    &copy; 2025 Belajar Bahasa Jawa. All rights reserved.
+    <br />
+    <a href="#kosakata">Kosakata</a> | <a href="#cerita">Cerita</a> | <a href="#kuis">Kuis</a> | <a href="#kontak">Kontak</a>
+  </footer>
+
+</body>
+</html>
